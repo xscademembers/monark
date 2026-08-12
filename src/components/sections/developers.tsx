@@ -7,8 +7,8 @@ import { SectionHeading } from "@/components/shared/section-heading";
 const developers = [
   {
     logo: "/images/logo/gev-group.png",
-    logoWidth: 666,
-    logoHeight: 212,
+    logoWidth: 194,
+    logoHeight: 50,
     name: "GEV Group",
     role: "Construction & Real Estate",
     legacy: "40+ years",
