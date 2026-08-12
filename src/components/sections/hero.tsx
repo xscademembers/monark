@@ -2,13 +2,14 @@
 
 import Image from "next/image";
 import { motion } from "motion/react";
-import { Building2, Waves, ArrowDown } from "lucide-react";
+import { MapPin, Building2, Waves, ArrowDown } from "lucide-react";
 import { EnquiryForm } from "@/components/shared/enquiry-form";
 import { sectionImages } from "@/lib/project-images";
 
 const highlights = [
   { icon: Waves, label: "500 m from Beach Road" },
   { icon: Building2, label: "2 Towers · 9 Floors · 81 Homes" },
+  { icon: MapPin, label: "Maharanipeta" },
 ];
 
 export function Hero() {
