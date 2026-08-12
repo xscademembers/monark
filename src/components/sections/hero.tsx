@@ -8,8 +8,8 @@ import { sectionImages } from "@/lib/project-images";
 
 const highlights = [
   { icon: Waves, label: "500m from Bay of Bengal" },
-  { icon: Building2, label: "81 Exclusive Residences" },
-  { icon: MapPin, label: "Maharanipeta, Vizag" },
+  { icon: Building2, label: "2 Towers · 9 Floors · 81 Homes" },
+  { icon: MapPin, label: "Gokhale Road, Maharanipeta" },
 ];
 
 export function Hero() {
@@ -41,17 +41,20 @@ export function Hero() {
               RERA Approved — P03290014688
             </div>
 
-            <h1 className="font-heading text-4xl sm:text-5xl lg:text-6xl xl:text-7xl text-white leading-[1.1] mb-6 drop-shadow-[0_4px_24px_rgba(0,0,0,0.5)]">
-              Where Luxury{" "}
-              <span className="text-gradient-gold drop-shadow-none">Flows</span>
+            <h1 className="font-heading text-4xl sm:text-5xl lg:text-6xl xl:text-7xl text-white leading-[1.1] mb-4 drop-shadow-[0_4px_24px_rgba(0,0,0,0.5)]">
+              The{" "}
+              <span className="text-gradient-gold drop-shadow-none">
+                Flow-Ever
+              </span>
               <br />
-              With the Sea
+              Lifestyle
             </h1>
 
             <p className="text-lg sm:text-xl text-white/90 max-w-xl mb-8 leading-relaxed drop-shadow-[0_2px_8px_rgba(0,0,0,0.4)]">
-              Premium 3 & 4 BHK apartments in Maharanipeta, Visakhapatnam.
-              Two iconic 9-story towers on 1.11 acres — crafted for just 81
-              discerning families.
+              In Visakhapatnam, only a whisper away from the sea, a
+              one-of-its-kind green living has taken shape. 3 &amp; 4 BHK
+              residences across two 9-storey towers on 1.11 acres — curated for
+              just 81 families.
             </p>
 
             <div className="flex flex-wrap gap-3 mb-10">

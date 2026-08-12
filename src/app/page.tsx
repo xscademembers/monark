@@ -7,8 +7,10 @@ import { Amenities } from "@/components/sections/amenities";
 import { Gallery } from "@/components/sections/gallery";
 import { SiteProgress } from "@/components/sections/site-progress";
 import { FloorPlans } from "@/components/sections/floor-plans";
+import { Specifications } from "@/components/sections/specifications";
 import { Investment } from "@/components/sections/investment";
 import { Developers } from "@/components/sections/developers";
+import { DesignTeam } from "@/components/sections/design-team";
 import { Testimonials } from "@/components/sections/testimonials";
 import { Location } from "@/components/sections/location";
 import { Contact } from "@/components/sections/contact";
@@ -25,8 +27,10 @@ export default function Home() {
       <Amenities />
       <Gallery />
       <FloorPlans />
+      <Specifications />
       <Investment />
       <Developers />
+      <DesignTeam />
       <Testimonials />
       <Location />
       <Contact />

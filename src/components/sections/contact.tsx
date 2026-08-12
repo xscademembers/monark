@@ -23,7 +23,7 @@ const contactInfo = [
   {
     icon: MapPin,
     label: "Site Address",
-    value: "14-37-17, Krishna Nagar, Maharani Peta, Visakhapatnam, Andhra Pradesh - 530002",
+    value: "Door No. 14-37-17, Gokhale Road, Maharanipeta, Visakhapatnam, Andhra Pradesh - 530002",
     href: "https://www.google.com/maps/place/Monark+Windwave/@17.7130429,83.3138963,910m",
   },
   {

@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   title:
     "Monark Windwave | Premium 3 & 4 BHK Sea-Facing Apartments in Visakhapatnam",
   description:
-    "Discover Monark Windwave — luxury 3 & 4 BHK apartments in Maharanipeta, Visakhapatnam. 500m from Bay of Bengal. 1.11 acres, 2 towers, 81 exclusive residences. RERA: P03290014688. Starting ₹2 Cr.",
+    "Monark Windwave — the Flow-Ever Lifestyle. Luxury 3 & 4 BHK apartments on Gokhale Road, Maharanipeta, Visakhapatnam. 500m from Bay of Bengal. 1.11 acres, 2 towers of 9 floors, 81 exclusive residences. RERA: P03290014688. Starting ₹2 Cr.",
   keywords: [
     "luxury apartments visakhapatnam",
     "3 BHK apartments vizag",
@@ -90,7 +90,7 @@ export default function RootLayout({
               email: "sales@monarkrealcon.com",
               address: {
                 "@type": "PostalAddress",
-                streetAddress: "Door No. 14-37-17, Maharanipeta",
+                streetAddress: "Door No. 14-37-17, Gokhale Road, Maharanipeta",
                 addressLocality: "Visakhapatnam",
                 addressRegion: "Andhra Pradesh",
                 postalCode: "530002",
@@ -134,20 +134,54 @@ export default function RootLayout({
               },
               petsAllowed: false,
               amenityFeature: [
-                { "@type": "LocationFeatureSpecification", name: "Swimming Pool" },
-                { "@type": "LocationFeatureSpecification", name: "Gymnasium" },
-                { "@type": "LocationFeatureSpecification", name: "Yoga Center" },
-                { "@type": "LocationFeatureSpecification", name: "Theater Room" },
-                { "@type": "LocationFeatureSpecification", name: "Children's Playground" },
-                { "@type": "LocationFeatureSpecification", name: "Indoor Games Room" },
-                { "@type": "LocationFeatureSpecification", name: "Outdoor Party Area" },
-                { "@type": "LocationFeatureSpecification", name: "Meditation Court" },
-                { "@type": "LocationFeatureSpecification", name: "Walking/Cycling Trail" },
-                { "@type": "LocationFeatureSpecification", name: "EV Charging" },
+                {
+                  "@type": "LocationFeatureSpecification",
+                  name: "Swimming Pool with Panoramic Sea View",
+                },
+                {
+                  "@type": "LocationFeatureSpecification",
+                  name: "Indoor/Outdoor Fitness Arena",
+                },
+                {
+                  "@type": "LocationFeatureSpecification",
+                  name: "Zen Deck with Serene Greens",
+                },
+                {
+                  "@type": "LocationFeatureSpecification",
+                  name: "Open-air Theatre and Entertainment Hub",
+                },
+                {
+                  "@type": "LocationFeatureSpecification",
+                  name: "Children's Playground with Mounds",
+                },
+                {
+                  "@type": "LocationFeatureSpecification",
+                  name: "Indoor Recreational Games",
+                },
+                {
+                  "@type": "LocationFeatureSpecification",
+                  name: "Open-air Party Deck",
+                },
+                {
+                  "@type": "LocationFeatureSpecification",
+                  name: "Meditation Court with Waterbody",
+                },
+                {
+                  "@type": "LocationFeatureSpecification",
+                  name: "Walking/Cycling Fitness Trail",
+                },
+                {
+                  "@type": "LocationFeatureSpecification",
+                  name: "Multi-play Court",
+                },
+                {
+                  "@type": "LocationFeatureSpecification",
+                  name: "EV Charging Points",
+                },
               ],
               address: {
                 "@type": "PostalAddress",
-                streetAddress: "Door No. 14-37-17, Maharanipeta",
+                streetAddress: "Door No. 14-37-17, Gokhale Road, Maharanipeta",
                 addressLocality: "Visakhapatnam",
                 addressRegion: "Andhra Pradesh",
                 postalCode: "530002",

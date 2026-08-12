@@ -15,125 +15,186 @@ export const galleryCategories = [
 ] as const;
 
 /**
- * Curated gallery — near-duplicate renders removed (same angle/lighting
- * exported multiple times with different filenames).
+ * Captions follow the amenity names used in the Monark Windwave brochure so the
+ * gallery, amenities list and floor plans all refer to the same spaces.
+ * Near-duplicate renders (same angle/lighting exported twice) are excluded.
  */
 export const galleryImages: GalleryImage[] = [
-  // Elevation (4 unique views)
+  // Elevation
   {
     src: "/images/elevation/elevation-night-1.jpg",
-    alt: "Monark Windwave towers at night with ambient lighting",
+    alt: "Monark Windwave towers at night — live in grandeur while peace flows in the wind",
     category: "Elevation",
   },
   {
     src: "/images/elevation/elevation-entry.jpg",
-    alt: "Monark Windwave grand entrance and drop-off zone",
+    alt: "Grand entryway to Monark Windwave with security cabin",
     category: "Elevation",
   },
   {
     src: "/images/elevation/elevation-day-1.jpg",
-    alt: "Monark Windwave street-facing daytime elevation",
+    alt: "Monark Windwave elevation fronting the 40 ft wide Gokhale Road",
     category: "Elevation",
   },
   {
     src: "/images/elevation/elevation-day-3.jpg",
-    alt: "Monark Windwave side elevation at sunset",
+    alt: "Monark Windwave side elevation with balconies at sunset",
+    category: "Elevation",
+  },
+  {
+    src: "/images/elevation/elevation-day-2.jpg",
+    alt: "Street-level view of Monark Windwave with landscaped compound and jacaranda blooms",
+    category: "Elevation",
+  },
+  {
+    src: "/images/elevation/elevation-day-5.jpg",
+    alt: "Twin towers seen from Gokhale Road with the naming signage at the entrance lobby",
+    category: "Elevation",
+  },
+  {
+    src: "/images/elevation/elevation-day-4.jpg",
+    alt: "Full front elevation of all four Monark Windwave wings with connecting link bridges",
+    category: "Elevation",
+  },
+  {
+    src: "/images/elevation/elevation-night-2.jpg",
+    alt: "Aerial night view of the lit towers with the terrace amenity deck and pool",
+    category: "Elevation",
+  },
+  {
+    src: "/images/elevation/elevation-night-3.jpg",
+    alt: "Monark Windwave at dusk, framed by the surrounding greens of Alibaug",
     category: "Elevation",
   },
 
-  // Interiors (6 unique rooms)
+  // Interiors
   {
     src: "/images/interiors/interior-living.jpg",
-    alt: "Spacious living room at Monark Windwave",
+    alt: "Drawing and living room with 800 x 1600 mm vitrified flooring",
     category: "Interiors",
   },
   {
     src: "/images/interiors/interior-master-bedroom.jpg",
-    alt: "Master bedroom with premium finishes",
+    alt: "Your master bedroom greets you with solace",
     category: "Interiors",
   },
   {
     src: "/images/interiors/interior-bedroom-2.jpg",
-    alt: "Guest bedroom at Monark Windwave",
+    alt: "Second bedroom with French doors opening to the balcony",
+    category: "Interiors",
+  },
+  {
+    src: "/images/interiors/interior-bedroom-3.jpg",
+    alt: "Sea-facing bedroom with a full-height mirrored wardrobe",
     category: "Interiors",
   },
   {
     src: "/images/interiors/interior-dining.jpg",
-    alt: "Elegant dining area with natural light",
+    alt: "Dining area flowing off the living room",
     category: "Interiors",
   },
   {
     src: "/images/interiors/interior-kitchen.jpg",
-    alt: "Modern modular kitchen",
+    alt: "Space for a modern modular kitchen with granite counter and utility",
     category: "Interiors",
   },
   {
     src: "/images/interiors/interior-lounge.jpg",
-    alt: "Indoor lounge and seating area",
-    category: "Interiors",
-  },
-  {
-    src: "/images/terrace/terrace-0.jpg",
-    alt: "Indoor games and recreation room",
+    alt: "A lounge area where every hue of relationships comes to life",
     category: "Interiors",
   },
 
-  // Ground (7 unique landscapes)
+  // Ground level
   {
-    src: "/images/ground/ground-landscape-1.jpg",
-    alt: "Grand driveway and landscaped arrival court",
+    src: "/images/ground/ground-landscape-4.jpg",
+    alt: "Arrival and departure zone with sculpted accent walls",
     category: "Ground",
   },
   {
-    src: "/images/ground/ground-landscape-2.jpg",
-    alt: "Central lawn with seating and pavilion",
+    src: "/images/ground/ground-landscape-1.jpg",
+    alt: "Entrance plaza surrounded with the luxury of lush greens",
     category: "Ground",
   },
   {
     src: "/images/ground/ground-landscape-3.jpg",
-    alt: "Curated outdoor landscape design",
-    category: "Ground",
-  },
-  {
-    src: "/images/ground/ground-landscape-4.jpg",
-    alt: "Garden walkways at ground level",
+    alt: "Walking and cycling fitness trail beneath a canopy of trees",
     category: "Ground",
   },
   {
     src: "/images/ground/ground-landscape-5.jpg",
-    alt: "Outdoor recreation and lawn areas",
+    alt: "The sound of serenity echoes at the meditation court with water feature",
+    category: "Ground",
+  },
+  {
+    src: "/images/ground/ground-landscape-2.jpg",
+    alt: "Scented garden with pavilion seating and flowering beds",
+    category: "Ground",
+  },
+  {
+    src: "/images/ground/ground-landscape-6.jpg",
+    alt: "Soothing garden for senior citizens with gazebo",
     category: "Ground",
   },
   {
     src: "/images/ground/ground-landscape-7.jpg",
-    alt: "Ground-level amenity landscape",
+    alt: "Hear the echoes of laughter at the children's playground with mounds",
     category: "Ground",
   },
   {
     src: "/images/ground/ground-landscape-8.jpg",
-    alt: "Outdoor green spaces at Monark Windwave",
+    alt: "Outdoor recreation zone with table tennis and seating",
     category: "Ground",
   },
 
-  // Terrace (4 unique rooftop views)
+  // Terrace level
+  {
+    src: "/images/terrace/terrace-9.jpg",
+    alt: "Swimming pool with panoramic sea view on the terrace",
+    category: "Terrace",
+  },
+  {
+    src: "/images/terrace/terrace-8.jpg",
+    alt: "Poolside relaxation lounge with refreshment counter",
+    category: "Terrace",
+  },
   {
     src: "/images/terrace/terrace-1.jpg",
-    alt: "Terrace gardens with panoramic sea views",
+    alt: "Take a leisurely stroll amid lush greens at the sea facing garden arena",
+    category: "Terrace",
+  },
+  {
+    src: "/images/terrace/terrace-2.jpg",
+    alt: "Channel your inner peace at the zen deck with serene greens",
+    category: "Terrace",
+  },
+  {
+    src: "/images/terrace/terrace-3.jpg",
+    alt: "Immerse in the thrill of entertainment at the open-air theatre",
+    category: "Terrace",
+  },
+  {
+    src: "/images/terrace/terrace-4.jpg",
+    alt: "Your favourite activities are set up at the multi-play court",
     category: "Terrace",
   },
   {
     src: "/images/terrace/terrace-5.jpg",
-    alt: "Terrace meditation and garden pavilion",
+    alt: "Open-air party deck with activity pavilions",
     category: "Terrace",
   },
   {
     src: "/images/terrace/terrace-6.jpg",
-    alt: "Upper-level terrace recreation space",
+    alt: "Indoor and outdoor fitness arena on the terrace",
     category: "Terrace",
   },
   {
-    src: "/images/terrace/terrace-9.jpg",
-    alt: "Terrace gazebo and retreat area",
+    src: "/images/terrace/terrace-7.jpg",
+    alt: "Fully equipped gymnasium with sea-facing glazing",
+    category: "Terrace",
+  },
+  {
+    src: "/images/terrace/terrace-0.jpg",
+    alt: "Indoor recreational games room with pool and table tennis",
     category: "Terrace",
   },
 ];
@@ -144,17 +205,10 @@ export const sectionImages = {
   investment: "/images/elevation/elevation-night-2.jpg",
   siteProgressPoster: "/images/elevation/elevation-day-3.jpg",
   contact: "/images/ground/ground-landscape-1.jpg",
+  specifications: "/images/interiors/interior-living.jpg",
   amenities: {
-    outdoor: "/images/ground/ground-landscape-5.jpg",
-    indoor: "/images/terrace/terrace-0.jpg",
-    terrace: "/images/terrace/terrace-5.jpg",
-    security: "/images/elevation/elevation-day-1.jpg",
-  },
-  floorPlans: {
-    "3 BHK — Type A": "/images/interiors/interior-living.jpg",
-    "3 BHK — Type B": "/images/interiors/interior-master-bedroom.jpg",
-    "3 BHK — Type C": "/images/interiors/interior-dining.jpg",
-    "3 BHK — Type D": "/images/interiors/interior-kitchen.jpg",
-    "4 BHK": "/images/interiors/interior-bedroom-2.jpg",
+    ground: "/images/ground/ground-landscape-5.jpg",
+    terrace: "/images/terrace/terrace-9.jpg",
+    utilities: "/images/elevation/elevation-day-1.jpg",
   },
 } as const;

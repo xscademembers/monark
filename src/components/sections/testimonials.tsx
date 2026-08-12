@@ -37,7 +37,7 @@ const testimonials = [
     name: "Capt. Ravi Teja",
     role: "Retired Naval Officer · 3 BHK",
     quote:
-      "The clubhouse, meditation court, and EV charging convinced us this is built for modern families. The floor plans are spacious and every inch feels thoughtfully designed.",
+      "The terrace pool, meditation court, and EV charging convinced us this is built for modern families. The floor plans are spacious and every inch feels thoughtfully designed.",
     rating: 5,
   },
   {

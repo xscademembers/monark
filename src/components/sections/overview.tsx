@@ -52,8 +52,8 @@ export function Overview() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           label="The Project"
-          title="A Flow-Ever Prestigious Address"
-          description="Monark Windwave rises in Maharanipeta — Visakhapatnam's most sought-after neighbourhood. Three visionary developers unite to deliver an unmatched living experience."
+          title="Spaciousness Flows Over Every Aspect of Your Lifestyle"
+          description="Monark Windwave is enclosed by verdant greens and teeming with amenities for a limited number of residents. From the exquisite arrival zone to the intelligently planned lift lobby, a royal feeling follows you across every space."
         />
 
         <motion.div

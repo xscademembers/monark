@@ -8,69 +8,68 @@ import { sectionImages } from "@/lib/project-images";
 
 const categories = [
   {
-    id: "outdoor",
-    label: "Outdoor",
+    id: "ground",
+    label: "Ground Level",
     amenities: [
-      "Swimming Pool & Yoga Deck",
-      "Multi-Play Court",
+      "Grand Entryway with Security Cabin",
+      "Arrival & Departure Zones with Accent Walls",
+      "Elevator Foyers for Block A and Block B",
+      "Soothing Garden for Senior Citizens with Gazebo",
+      "Scented Garden with Pavilion",
+      "Outdoor Recreation Zone",
       "Children's Playground with Mounds",
-      "Outdoor Party Area",
-      "Outdoor Movie Zone",
-      "Sea-Gazing Lawn",
-      "Walking & Cycling Fitness Trail",
-      "Soothing Garden for Senior Citizens",
+      "Meditation Court with Waterbody",
+      "Floral Paradise",
+      "Walking / Cycling Fitness Trail",
+      "Sacred Orchard",
+      "Surrounding Canopy of Towering Trees",
     ],
-    image: sectionImages.amenities.outdoor,
-    imageAlt: "Monark Windwave outdoor landscaped recreation areas",
-  },
-  {
-    id: "indoor",
-    label: "Indoor",
-    amenities: [
-      "Indoor Games Room",
-      "Fully-Equipped Gymnasium",
-      "Private Theater Room",
-      "Yoga & Meditation Center",
-      "Comfortable Sitting Lounges",
-      "Grand Entry Lobby with Accent Walls",
-    ],
-    image: sectionImages.amenities.indoor,
-    imageAlt: "Monark Windwave indoor lounge and leisure spaces",
+    image: sectionImages.amenities.ground,
+    imageAlt:
+      "Meditation court with water feature at the ground level of Monark Windwave",
   },
   {
     id: "terrace",
-    label: "Terrace & Landscape",
+    label: "Terrace Level",
     amenities: [
-      "Scented Garden with Pavilion",
-      "Meditation Court with Waterbody",
-      "Floral Paradise",
-      "Sacred Orchard",
-      "Gazebo Retreat",
-      "Rooftop Recreation Zone",
+      "Swimming Pool with Panoramic Sea View",
+      "Sea Facing Garden Arena",
+      "Zen Deck with Serene Greens",
+      "Open-air Theatre and Entertainment Hub",
+      "Versatile Indoor / Outdoor Activity Pavilions",
+      "Indoor Recreational Games with Outdoor Relaxation Lounge",
+      "Multi-play Court",
+      "Open-air Party Deck",
+      "Indoor / Outdoor Fitness Arena",
     ],
     image: sectionImages.amenities.terrace,
-    imageAlt: "Monark Windwave terrace gardens and rooftop amenities",
+    imageAlt: "Terrace swimming pool with panoramic sea view at Monark Windwave",
   },
   {
-    id: "security",
-    label: "Safety & Tech",
+    id: "utilities",
+    label: "Safety & Utilities",
     amenities: [
-      "CCTV Surveillance at Critical Points",
+      "Surveillance Cameras with Central Monitoring",
       "Boom Barriers at Main Gate",
-      "Solar-Powered Security Fence",
-      "Intercom in All Apartments",
-      "EV Charging Points",
-      "100% DG Backup for Common Areas",
-      "Smart Energy Meters",
-      "Hydro-Pneumatic Water Supply",
+      "Solar Powered Security Fence on Compound Wall",
+      "Intercom Connecting Every Apartment to Security",
+      "EV Charging Points in Common Parking",
+      "100% DG Back-up for Common Areas",
+      "Smart Energy Meters for Every Flat",
+      "Hydro Pneumatic Water Supply",
+      "Sewage Treatment Plant with Water Reuse",
+      "Rainwater Recharge System",
+      "High Speed Automatic Passenger Lifts",
+      "Professionally Lit Landscape",
     ],
-    image: sectionImages.amenities.security,
-    imageAlt: "Monark Windwave building with modern security and smart features",
+    image: sectionImages.amenities.utilities,
+    imageAlt:
+      "Monark Windwave elevation showing secured entry along Gokhale Road",
   },
 ];
 
 export function Amenities() {
-  const [active, setActive] = useState("outdoor");
+  const [active, setActive] = useState("ground");
   const activeCategory = categories.find((c) => c.id === active)!;
 
   return (
@@ -78,8 +77,8 @@ export function Amenities() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           label="World-Class Amenities"
-          title="Designed for the Life You Deserve"
-          description="Two levels of curated amenities across outdoor recreation, indoor leisure, landscaped terraces, and smart safety — crafted for 81 families who expect the finest."
+          title="Amenities Overflow With Abundance"
+          description="Recreation and leisure at Monark Windwave spans the ground level and the terrace — garden greens for contemplation, active engagements for recreation, and everything in between for a rare collection of 81 families."
         />
 
         <div className="flex flex-wrap justify-center gap-3 mt-12 mb-10">
@@ -123,7 +122,7 @@ export function Amenities() {
                   key={amenity}
                   initial={{ opacity: 0, x: 20 }}
                   animate={{ opacity: 1, x: 0 }}
-                  transition={{ delay: i * 0.05 }}
+                  transition={{ delay: i * 0.04 }}
                   className="flex items-center gap-3 p-4 bg-cream rounded-xl"
                 >
                   <div className="w-2 h-2 rounded-full bg-gold shrink-0" />

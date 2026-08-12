@@ -20,10 +20,10 @@ const developers = [
     logoWidth: 200,
     logoHeight: 152,
     name: "Bothra Group",
-    role: "Logistics & Shipping",
+    role: "Logistics & Transportation",
     legacy: "50+ years",
-    stat: "8 offices across 4 continents",
-    desc: "Founded in 1975 and headquartered in Visakhapatnam, Bothra Group is an end-to-end logistics leader spanning stevedoring, port terminals, ocean transportation, and inland logistics — a business built on trust for five decades.",
+    stat: "End-to-end solutions, globally",
+    desc: "A logistics partner that alleviates supply-chain disruptions with smart technology and robust transportation solutions. Globally known for customized end-to-end solutions across every important sector of transportation and logistics, backed by a team with more than five decades of shared experience.",
   },
   {
     logo: "/images/logo/khushi-realcon.png",
@@ -44,7 +44,7 @@ export function Developers() {
         <SectionHeading
           label="One Vision. Three Masterminds."
           title="Built by Industry Veterans"
-          description="Three esteemed industry leaders have united under the Monark banner to deliver an extraordinary living experience in Visakhapatnam."
+          description="We are Monark, an ambitious amalgamation of three esteemed industry veterans who have come together to create a remarkable living, designed for the free-flowing life you deserve."
         />
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 mt-14">
@@ -88,6 +88,20 @@ export function Developers() {
             ),
           )}
         </div>
+
+        <motion.p
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5 }}
+          className="max-w-3xl mx-auto text-center text-base text-muted-foreground leading-relaxed mt-12"
+        >
+          We collectively believe a home should be the epitome of security and
+          comfort while defining the lifestyle of its residents. Keeping that
+          belief in mind, we have created thoughtfully-planned interior spaces,
+          extensive green hangouts and plenty of lifestyle stories at Monark
+          Windwave.
+        </motion.p>
       </div>
     </section>
   );

@@ -12,6 +12,7 @@ const navLinks = [
   { label: "Amenities", href: "#amenities" },
   { label: "Gallery", href: "#gallery" },
   { label: "Floor Plans", href: "#floorplans" },
+  { label: "Specs", href: "#specifications" },
   { label: "Investment", href: "#investment" },
   { label: "Testimonials", href: "#testimonials" },
   { label: "Location", href: "#location" },

@@ -4,7 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import { motion, AnimatePresence } from "motion/react";
 import { SectionHeading } from "@/components/shared/section-heading";
-import { X, ChevronLeft, ChevronRight } from "lucide-react";
+import { ImageLightbox } from "@/components/shared/image-lightbox";
 import { galleryCategories, galleryImages } from "@/lib/project-images";
 
 export function Gallery() {
@@ -15,12 +15,6 @@ export function Gallery() {
     filter === "All"
       ? galleryImages
       : galleryImages.filter((img) => img.category === filter);
-
-  const closeLightbox = () => setLightbox(null);
-  const prev = () =>
-    setLightbox((i) => (i !== null ? (i - 1 + filtered.length) % filtered.length : null));
-  const next = () =>
-    setLightbox((i) => (i !== null ? (i + 1) % filtered.length : null));
 
   return (
     <section id="gallery" className="py-20 lg:py-28 bg-cream">
@@ -77,52 +71,13 @@ export function Gallery() {
         </div>
       </div>
 
-      <AnimatePresence>
-        {lightbox !== null && (
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            className="fixed inset-0 z-[70] bg-black/95 flex items-center justify-center"
-            onClick={closeLightbox}
-          >
-            <button
-              onClick={closeLightbox}
-              className="absolute top-6 right-6 text-white/70 hover:text-white z-10"
-              aria-label="Close"
-            >
-              <X className="w-8 h-8" />
-            </button>
-            <button
-              onClick={(e) => { e.stopPropagation(); prev(); }}
-              className="absolute left-4 text-white/70 hover:text-white z-10"
-              aria-label="Previous"
-            >
-              <ChevronLeft className="w-10 h-10" />
-            </button>
-            <button
-              onClick={(e) => { e.stopPropagation(); next(); }}
-              className="absolute right-4 text-white/70 hover:text-white z-10"
-              aria-label="Next"
-            >
-              <ChevronRight className="w-10 h-10" />
-            </button>
-            <div
-              className="relative w-[90vw] h-[80vh]"
-              onClick={(e) => e.stopPropagation()}
-            >
-              <Image
-                src={filtered[lightbox].src}
-                alt={filtered[lightbox].alt}
-                fill
-                className="object-contain"
-                sizes="90vw"
-                quality={85}
-              />
-            </div>
-          </motion.div>
-        )}
-      </AnimatePresence>
+      <ImageLightbox
+        items={filtered}
+        index={lightbox}
+        onClose={() => setLightbox(null)}
+        onIndexChange={setLightbox}
+        contain={false}
+      />
     </section>
   );
 }

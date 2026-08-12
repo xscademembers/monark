@@ -184,8 +184,8 @@ export function EnquiryForm({
             className="flex h-10 w-full rounded-md border px-3 py-2 text-sm ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 bg-background border-input text-foreground"
           >
             <option value="">Select BHK</option>
-            <option value="3bhk">3 BHK (1,700-2,400 sq.ft)</option>
-            <option value="4bhk">4 BHK (3,000-3,500 sq.ft)</option>
+            <option value="3bhk">3 BHK (1,818 - 2,631 sq.ft)</option>
+            <option value="4bhk">4 BHK (3,115 - 3,431 sq.ft)</option>
           </select>
         </div>
       </div>

@@ -9,7 +9,9 @@ const quickLinks = [
   { label: "Amenities", href: "#amenities" },
   { label: "Gallery", href: "#gallery" },
   { label: "Floor Plans", href: "#floorplans" },
+  { label: "Specifications", href: "#specifications" },
   { label: "Investment", href: "#investment" },
+  { label: "Design Team", href: "#design-team" },
   { label: "Testimonials", href: "#testimonials" },
   { label: "Location", href: "#location" },
   { label: "Contact", href: "#contact" },
@@ -29,8 +31,8 @@ export function Footer() {
               className="h-12 w-auto mb-4"
             />
             <p className="text-white/60 text-sm leading-relaxed mb-4">
-              Premium 3 & 4 BHK luxury apartments in Visakhapatnam by Monark
-              Realcon. Where luxury flows with the sea.
+              Premium 3 &amp; 4 BHK apartments in Visakhapatnam by Monark. The
+              ever flow of life calls you to reside in Windwave.
             </p>
             <p className="text-xs text-white/40">
               RERA No: P03290014688
@@ -84,13 +86,22 @@ export function Footer() {
             <div className="flex items-start gap-2 text-sm text-white/60">
               <MapPin className="w-4 h-4 text-gold shrink-0 mt-0.5" />
               <span>
-                Door No. 14-37-17, Maharanipeta, Visakhapatnam - 530002
+                Door No. 14-37-17, Gokhale Road, Maharanipeta, Visakhapatnam -
+                530002
               </span>
             </div>
-            <div className="mt-4">
+            <div className="mt-4 space-y-1">
+              <a
+                href="https://www.monarkwindwave.com"
+                className="block text-sm text-gold hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                www.monarkwindwave.com
+              </a>
               <a
                 href="https://www.monarkrealcon.com"
-                className="text-sm text-gold hover:underline"
+                className="block text-sm text-white/60 hover:text-gold transition-colors"
                 target="_blank"
                 rel="noopener noreferrer"
               >
