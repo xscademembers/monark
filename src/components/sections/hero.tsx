@@ -2,14 +2,13 @@
 
 import Image from "next/image";
 import { motion } from "motion/react";
-import { MapPin, Building2, Waves, ArrowDown } from "lucide-react";
+import { Building2, Waves, ArrowDown } from "lucide-react";
 import { EnquiryForm } from "@/components/shared/enquiry-form";
 import { sectionImages } from "@/lib/project-images";
 
 const highlights = [
-  { icon: Waves, label: "500m from Bay of Bengal" },
+  { icon: Waves, label: "500 m from Beach Road" },
   { icon: Building2, label: "2 Towers · 9 Floors · 81 Homes" },
-  { icon: MapPin, label: "Gokhale Road, Maharanipeta" },
 ];
 
 export function Hero() {
@@ -71,16 +70,16 @@ export function Hero() {
               ))}
             </div>
 
-            <div className="flex flex-wrap gap-4">
+            <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4">
               <a
                 href="#contact"
-                className="gold-gradient text-white font-bold text-base px-8 h-12 rounded-xl inline-flex items-center justify-center shadow-lg shadow-amber-900/30 hover:shadow-xl hover:shadow-amber-900/40 transition-shadow"
+                className="order-2 sm:order-1 gold-gradient text-white font-bold text-base px-8 h-12 rounded-xl inline-flex items-center justify-center shadow-lg shadow-amber-900/30 hover:shadow-xl hover:shadow-amber-900/40 transition-shadow"
               >
                 Schedule Site Visit
               </a>
               <a
                 href="#overview"
-                className="border-2 border-white/40 text-white hover:bg-white/15 font-bold text-base bg-white/5 backdrop-blur-sm h-12 px-8 rounded-xl inline-flex items-center justify-center transition-all"
+                className="order-1 sm:order-2 border-2 border-white/40 text-white hover:bg-white/15 font-bold text-base bg-white/5 backdrop-blur-sm h-12 px-8 rounded-xl inline-flex items-center justify-center transition-all"
               >
                 Explore Project
               </a>
