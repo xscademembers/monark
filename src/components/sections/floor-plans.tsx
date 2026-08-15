@@ -56,8 +56,8 @@ export function FloorPlans() {
     <section id="floorplans" className="py-20 lg:py-28 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
-          label="Floor Plans"
-          title="A Glance at the Details of Your Home-to-Be"
+          label="A Glance at the Details of Your Home-to-Be"
+          title="Floor Plans"
           description="Nine distinct unit types across two 9-storeyed towers — only 81 apartments in all. Every plan below is the actual approved layout, with exact carpet, balcony and saleable areas."
         />
 
@@ -224,13 +224,15 @@ export function FloorPlans() {
         </div>
 
         <div className="mt-20">
-          <h3 className="font-heading text-2xl sm:text-3xl font-bold text-navy text-left mb-3">
-            Master Plans
-          </h3>
-          <p className="text-muted-foreground text-left max-w-2xl mb-8">
-            See how the nine units sit across both towers, and where every
-            amenity lands at ground and terrace level.
-          </p>
+          <div className="w-full lg:w-3/5">
+            <h3 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight text-navy text-left mb-4">
+              Master Plans
+            </h3>
+            <p className="text-base sm:text-lg leading-relaxed text-muted-foreground text-left mb-8">
+              See how the nine units sit across both towers, and where every
+              amenity lands at ground and terrace level.
+            </p>
+          </div>
 
           <div className="flex flex-wrap justify-start gap-3 mb-8">
             {masterPlans.map(({ title }, i) => (

@@ -23,27 +23,31 @@ export function SectionHeading({
       transition={{ duration: 0.6 }}
       className={align === "center" ? "text-center" : "text-left"}
     >
-      {label && (
-        <span className="inline-block text-xs font-semibold tracking-[0.3em] uppercase text-gold mb-4">
-          {label}
-        </span>
-      )}
-      <h2
-        className={`font-heading text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight mb-4 ${
-          light ? "text-white" : "text-navy"
-        }`}
+      <div
+        className={`w-full lg:w-3/5 ${align === "center" ? "mx-auto" : ""}`}
       >
-        {title}
-      </h2>
-      {description && (
-        <p
-          className={`text-base sm:text-lg max-w-2xl leading-relaxed ${
-            align === "center" ? "mx-auto" : ""
-          } ${light ? "text-white/70" : "text-muted-foreground"}`}
+        {label && (
+          <span className="inline-block text-xs font-semibold tracking-[0.3em] uppercase text-gold mb-4">
+            {label}
+          </span>
+        )}
+        <h2
+          className={`font-heading text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight mb-4 ${
+            light ? "text-white" : "text-navy"
+          }`}
         >
-          {description}
-        </p>
-      )}
+          {title}
+        </h2>
+        {description && (
+          <p
+            className={`text-base sm:text-lg leading-relaxed ${
+              light ? "text-white/70" : "text-muted-foreground"
+            }`}
+          >
+            {description}
+          </p>
+        )}
+      </div>
     </motion.div>
   );
 }
