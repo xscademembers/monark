@@ -6,7 +6,7 @@ export function SectionHeading({
   label,
   title,
   description,
-  align = "center",
+  align = "left",
   light = false,
 }: {
   label?: string;

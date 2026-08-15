@@ -25,7 +25,7 @@ export function Gallery() {
           description="Explore Monark Windwave through architectural elevations, interior finishes, landscaped grounds, and terrace amenities."
         />
 
-        <div className="flex flex-wrap justify-center gap-3 mt-12 mb-10">
+        <div className="flex flex-wrap justify-start gap-3 mt-12 mb-10">
           {galleryCategories.map((cat) => (
             <button
               key={cat}

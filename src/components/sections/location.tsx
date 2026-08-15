@@ -125,7 +125,7 @@ export function Location() {
           description="Monark Windwave is a stellar addition to the constellation of this high-spirited neighbourhood. Connected and close to the best malls, hotels and hospitals, this elite address on Gokhale Road will be your pin code of pride."
         />
 
-        <div className="flex flex-wrap justify-center gap-3 mt-10">
+        <div className="flex flex-wrap justify-start gap-3 mt-10">
           {highlights.map((highlight) => (
             <div
               key={highlight}

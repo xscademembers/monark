@@ -61,7 +61,7 @@ export function FloorPlans() {
           description="Nine distinct unit types across two 9-storeyed towers — only 81 apartments in all. Every plan below is the actual approved layout, with exact carpet, balcony and saleable areas."
         />
 
-        <div className="flex flex-wrap justify-center gap-3 mt-12 mb-10">
+        <div className="flex flex-wrap justify-start gap-3 mt-12 mb-10">
           {filters.map(({ id, label }) => {
             const count = units.filter((u) => matchesFilter(u, id)).length;
             return (
@@ -224,15 +224,15 @@ export function FloorPlans() {
         </div>
 
         <div className="mt-20">
-          <h3 className="font-heading text-2xl sm:text-3xl font-bold text-navy text-center mb-3">
+          <h3 className="font-heading text-2xl sm:text-3xl font-bold text-navy text-left mb-3">
             Master Plans
           </h3>
-          <p className="text-muted-foreground text-center max-w-2xl mx-auto mb-8">
+          <p className="text-muted-foreground text-left max-w-2xl mb-8">
             See how the nine units sit across both towers, and where every
             amenity lands at ground and terrace level.
           </p>
 
-          <div className="flex flex-wrap justify-center gap-3 mb-8">
+          <div className="flex flex-wrap justify-start gap-3 mb-8">
             {masterPlans.map(({ title }, i) => (
               <button
                 key={title}

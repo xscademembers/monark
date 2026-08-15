@@ -81,7 +81,7 @@ export function Amenities() {
           description="Recreation and leisure at Monark Windwave spans the ground level and the terrace — garden greens for contemplation, active engagements for recreation, and everything in between for a rare collection of 81 families."
         />
 
-        <div className="flex flex-wrap justify-center gap-3 mt-12 mb-10">
+        <div className="flex flex-wrap justify-start gap-3 mt-12 mb-10">
           {categories.map(({ id, label }) => (
             <button
               key={id}
