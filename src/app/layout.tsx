@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   title:
     "Monark Windwave | Premium 3 & 4 BHK Sea-Facing Apartments in Visakhapatnam",
   description:
-    "Monark Windwave — the Flow-Ever Lifestyle. Luxury 3 & 4 BHK apartments on Gokhale Road, Maharanipeta, Visakhapatnam. 500m from Bay of Bengal. 1.11 acres, 2 towers of 9 floors, 81 exclusive residences. RERA: P03290014688. Starting ₹2 Cr.",
+    "Monark Windwave — the Flow-Ever Lifestyle. Luxury 3 & 4 BHK apartments on Gokhale Road, Maharanipeta, Visakhapatnam. 500m from Bay of Bengal. 1.11 acres, 2 towers of 9 floors, 81 exclusive residences. RERA: P03290014688.",
   keywords: [
     "luxury apartments visakhapatnam",
     "3 BHK apartments vizag",
@@ -101,7 +101,6 @@ export default function RootLayout({
                 latitude: "17.7130429",
                 longitude: "83.3138963",
               },
-              priceRange: "₹2 Cr - ₹5 Cr",
               openingHoursSpecification: {
                 "@type": "OpeningHoursSpecification",
                 dayOfWeek: [

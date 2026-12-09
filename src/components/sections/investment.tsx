@@ -9,8 +9,6 @@ import {
   ShieldCheck,
   Landmark,
   BarChart3,
-  ArrowUpRight,
-  IndianRupee,
 } from "lucide-react";
 import Image from "next/image";
 import { sectionImages } from "@/lib/project-images";
@@ -122,22 +120,11 @@ export function Investment() {
           viewport={{ once: true }}
           className="text-center"
         >
-          <div className="inline-flex items-center gap-3 p-6 rounded-2xl border border-gold/30 bg-gold/10 mb-6">
-            <IndianRupee className="w-8 h-8 text-gold" />
-            <div className="text-left">
-              <p className="text-white/60 text-sm">Starting Price Range</p>
-              <p className="text-white font-heading text-2xl font-bold">
-                ₹2 Cr — ₹5 Cr+
-              </p>
-            </div>
-            <ArrowUpRight className="w-5 h-5 text-gold ml-2" />
-          </div>
-          <br />
           <a
             href="#contact"
             className="gold-gradient text-white font-semibold text-base px-10 h-9 rounded-lg inline-flex items-center justify-center"
           >
-            Get Investment Brochure & Pricing
+            Get Investment Brochure
           </a>
         </motion.div>
       </div>
