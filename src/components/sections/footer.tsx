@@ -4,13 +4,11 @@ import Image from "next/image";
 import { Phone, Mail, MapPin } from "lucide-react";
 
 const quickLinks = [
-  { label: "Site Progress", href: "#site-progress" },
   { label: "Overview", href: "#overview" },
   { label: "Amenities", href: "#amenities" },
   { label: "Gallery", href: "#gallery" },
   { label: "Floor Plans", href: "#floorplans" },
   { label: "Specifications", href: "#specifications" },
-  { label: "Investment", href: "#investment" },
   { label: "Design Team", href: "#design-team" },
   { label: "Testimonials", href: "#testimonials" },
   { label: "Location", href: "#location" },

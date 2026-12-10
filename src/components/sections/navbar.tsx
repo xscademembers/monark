@@ -7,13 +7,11 @@ import { Menu, X, Phone } from "lucide-react";
 
 
 const navLinks = [
-  { label: "Site Progress", href: "#site-progress" },
   { label: "Overview", href: "#overview" },
   { label: "Amenities", href: "#amenities" },
   { label: "Gallery", href: "#gallery" },
   { label: "Floor Plans", href: "#floorplans" },
   { label: "Specs", href: "#specifications" },
-  { label: "Investment", href: "#investment" },
   { label: "Testimonials", href: "#testimonials" },
   { label: "Location", href: "#location" },
   { label: "Contact", href: "#contact" },

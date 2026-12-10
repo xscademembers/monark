@@ -5,10 +5,8 @@ import { Hero } from "@/components/sections/hero";
 import { Overview } from "@/components/sections/overview";
 import { Amenities } from "@/components/sections/amenities";
 import { Gallery } from "@/components/sections/gallery";
-import { SiteProgress } from "@/components/sections/site-progress";
 import { FloorPlans } from "@/components/sections/floor-plans";
 import { Specifications } from "@/components/sections/specifications";
-import { Investment } from "@/components/sections/investment";
 import { Developers } from "@/components/sections/developers";
 import { DesignTeam } from "@/components/sections/design-team";
 import { Testimonials } from "@/components/sections/testimonials";
@@ -22,13 +20,11 @@ export default function Home() {
     <main>
       <Navbar />
       <Hero />
-      <SiteProgress />
       <Overview />
       <Amenities />
       <Gallery />
       <FloorPlans />
       <Specifications />
-      <Investment />
       <Developers />
       <DesignTeam />
       <Testimonials />
