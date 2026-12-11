@@ -5,6 +5,7 @@ import { Hero } from "@/components/sections/hero";
 import { Overview } from "@/components/sections/overview";
 import { Amenities } from "@/components/sections/amenities";
 import { Gallery } from "@/components/sections/gallery";
+import { Brochure } from "@/components/sections/brochure";
 import { FloorPlans } from "@/components/sections/floor-plans";
 import { Specifications } from "@/components/sections/specifications";
 import { Developers } from "@/components/sections/developers";
@@ -23,6 +24,7 @@ export default function Home() {
       <Overview />
       <Amenities />
       <Gallery />
+      <Brochure />
       <FloorPlans />
       <Specifications />
       <Developers />

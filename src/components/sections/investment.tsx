@@ -12,6 +12,7 @@ import {
 } from "lucide-react";
 import Image from "next/image";
 import { sectionImages } from "@/lib/project-images";
+import { BROCHURE_URL, BROCHURE_FILENAME } from "@/components/sections/brochure";
 
 const investmentReasons = [
   {
@@ -121,7 +122,8 @@ export function Investment() {
           className="text-center"
         >
           <a
-            href="#contact"
+            href={BROCHURE_URL}
+            download={BROCHURE_FILENAME}
             className="gold-gradient text-white font-semibold text-base px-10 h-9 rounded-lg inline-flex items-center justify-center"
           >
             Get Investment Brochure

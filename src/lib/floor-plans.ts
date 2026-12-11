@@ -193,8 +193,16 @@ export const units: Unit[] = [
     common: 514,
     bedrooms: 3,
     toilets: 3,
-    balconies: ["Balcony off the living and dining"],
-    rooms: [],
+    balconies: ["5'6\" x 12'0\""],
+    rooms: [
+      { label: "Living", size: "18'4\" x 12'6\"" },
+      { label: "Dining", size: "17'0\" x 13'0\"" },
+      { label: "Bedroom 1", size: "12'11\" x 10'6\"" },
+      { label: "Bedroom 2", size: "11'5\" x 13'1\"" },
+      { label: "Kitchen", size: "12'7\" x 10'6\"" },
+      { label: "Dress", size: "5'6\" x 7'2\"" },
+      { label: "Utility", size: "10'11\" x 4'8\"" },
+    ],
     highlights: [
       "Efficient layout — 1,321 sq.ft carpet",
       "All three bedrooms on one wing",
@@ -217,7 +225,7 @@ export const units: Unit[] = [
     toilets: 3,
     balconies: ["Balcony alongside the kitchen and dining"],
     rooms: [
-      { label: "Living / Dining", size: "25'7\" x 12'1\"" },
+      { label: "Living / Dining", size: "25'7\" x 12'4\"" },
       { label: "Master Bedroom", size: "13'5\" x 14'8\"" },
       { label: "Bedroom 1", size: "10'0\" x 13'8\"" },
       { label: "Bedroom 2", size: "10'0\" x 13'4\"" },

@@ -203,6 +203,7 @@ export const sectionImages = {
   hero: "/images/elevation/elevation-night-1 - Copy.jpg",
   overview: "/images/elevation/elevation-entry.jpg",
   investment: "/images/elevation/elevation-night-2.jpg",
+  brochure: "/images/elevation/elevation-day-4.jpg",
   siteProgressPoster: "/images/elevation/elevation-day-3.jpg",
   contact: "/images/ground/ground-landscape-1.jpg",
   specifications: "/images/interiors/interior-living.jpg",
