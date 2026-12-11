@@ -56,7 +56,7 @@ Monark Windwave is a stellar addition to the constellation of this high-spirited
 neighbourhood. Connected and close to the best malls, hotels, hospitals and more, this
 elite address will be your pin code of pride.
 
-- 500 m away from Bay of Bengal
+- 400 m away from Bay of Bengal
 - 3 Major 5-Star Hotels within 400 m radius
 - Major Hospitals within 1.5 km radius
 

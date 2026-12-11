@@ -23,7 +23,7 @@ const investmentReasons = [
   {
     icon: MapPin,
     title: "Unbeatable Micro-Location",
-    desc: "Maharanipeta is Vizag's most prestigious address — 500m from Bay of Bengal, surrounded by 5-star hotels, top hospitals, and premium retail. This location has zero comparable supply.",
+    desc: "Maharanipeta is Vizag's most prestigious address — 400m from Bay of Bengal, surrounded by 5-star hotels, top hospitals, and premium retail. This location has zero comparable supply.",
   },
   {
     icon: Building2,

@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   title:
     "Monark Windwave | Premium 3 & 4 BHK Sea-Facing Apartments in Visakhapatnam",
   description:
-    "Monark Windwave — the Flow-Ever Lifestyle. Luxury 3 & 4 BHK apartments on Gokhale Road, Maharanipeta, Visakhapatnam. 500m from Bay of Bengal. 1.11 acres, 2 towers of 9 floors, 81 exclusive residences. RERA: P03290014688.",
+    "Monark Windwave — the Flow-Ever Lifestyle. Luxury 3 & 4 BHK apartments on Gokhale Road, Maharanipeta, Visakhapatnam. 400m from Bay of Bengal. 1.11 acres, 2 towers of 9 floors, 81 exclusive residences. RERA: P03290014688.",
   keywords: [
     "luxury apartments visakhapatnam",
     "3 BHK apartments vizag",
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Monark Windwave | Luxury Sea-Facing Apartments in Visakhapatnam",
     description:
-      "Premium 3 & 4 BHK residences, 500m from Bay of Bengal. 81 exclusive apartments across 2 towers on 1.11 acres.",
+      "Premium 3 & 4 BHK residences, 400m from Bay of Bengal. 81 exclusive apartments across 2 towers on 1.11 acres.",
     url: "https://monarkwindwave.com",
     siteName: "Monark Windwave",
     locale: "en_IN",
@@ -54,7 +54,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Monark Windwave | Luxury Sea-Facing Apartments in Visakhapatnam",
     description:
-      "Premium 3 & 4 BHK residences, 500m from Bay of Bengal. 81 exclusive apartments.",
+      "Premium 3 & 4 BHK residences, 400m from Bay of Bengal. 81 exclusive apartments.",
   },
   robots: {
     index: true,
@@ -84,7 +84,7 @@ export default function RootLayout({
               "@type": "RealEstateAgent",
               name: "Monark Windwave",
               description:
-                "Premium 3 & 4 BHK luxury apartments in Visakhapatnam, 500m from Bay of Bengal",
+                "Premium 3 & 4 BHK luxury apartments in Visakhapatnam, 400m from Bay of Bengal",
               url: "https://monarkwindwave.com",
               telephone: "+919505495054",
               email: "sales@monarkrealcon.com",
@@ -126,7 +126,7 @@ export default function RootLayout({
               "@type": "ApartmentComplex",
               name: "Monark Windwave",
               description:
-                "Luxury 3 & 4 BHK apartments with world-class amenities, 500m from Bay of Bengal in Visakhapatnam",
+                "Luxury 3 & 4 BHK apartments with world-class amenities, 400m from Bay of Bengal in Visakhapatnam",
               numberOfAvailableAccommodation: {
                 "@type": "QuantitativeValue",
                 value: 81,

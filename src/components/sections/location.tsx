@@ -18,7 +18,7 @@ import {
 } from "lucide-react";
 
 const highlights = [
-  "500 m from the Bay of Bengal",
+  "400 m from the Bay of Bengal",
   "3 major 5-star hotels within a 400 m radius",
   "Major hospitals within a 1.5 km radius",
 ];
@@ -104,7 +104,7 @@ const locationData = [
     icon: Waves,
     title: "Beach & Waterfront",
     places: [
-      { name: "Bay of Bengal", dist: "500 m" },
+      { name: "Bay of Bengal", dist: "400 m" },
       { name: "RK Beach", dist: "1.7 km" },
     ],
   },

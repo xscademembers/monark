@@ -10,7 +10,7 @@ const stats = [
   { value: "1.11", unit: "Acres", desc: "Total Development" },
   { value: "2", unit: "Towers", desc: "9 Floors Each" },
   { value: "81", unit: "Families", desc: "Exclusive Residences" },
-  { value: "500m", unit: "", desc: "From Bay of Bengal" },
+  { value: "400m", unit: "", desc: "From Bay of Bengal" },
 ];
 
 const features = [
